@@ -135,13 +135,13 @@ PANELS = [
         "color": RED,
         "headline": "Bitcoin crashes below $50,000 as crypto fear hits record low",
         "body": ("The largest cryptocurrency slid under $50,000 on mounting "
-                 "encryption-security concerns, with market fear at a record low."),
+                 "encryption-security concerns."),
         "icon": "chart",
     },
     {
         "tag": "AMERICAS  •  CUBA",
         "color": BLUE,
-        "headline": "Cuba condemns 'flagrant' airspace violation after jet over Havana",
+        "headline": "Cuba condemns 'flagrant' airspace violation over Havana",
         "body": ("Havana protested after a military jet flew over the capital, "
                  "in a violation condemned as flagrant."),
         "icon": "cuba",
