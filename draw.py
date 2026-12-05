@@ -164,8 +164,8 @@ def main():
           icon=icon_chess)
 
     # ---- also-today strip ----
-    ay = 908
-    d.rectangle([24, ay, 1000, ay + 62], outline=LINE, width=2)
+    ay = 904
+    d.rectangle([24, ay, 1000, ay + 70], outline=LINE, width=2)
     d.text((36, ay + 8), "ALSO TODAY", font=font(SANS_B, 17), fill=RED)
     para(d, 36, ay + 32,
          "Magnitude 5.5 quake shakes central Turkey  •  Cheetah gives birth "
@@ -174,7 +174,7 @@ def main():
          font(SANS, 16), 952, 21, color=(52, 50, 46))
 
     # ---- footer ----
-    d.text((W // 2, 982),
+    d.text((W // 2, 984),
            "The news of Saturday, 5 December 2026 — in one image.",
            font=font(SERIF, 18), fill=GREY, anchor="ma")
 
